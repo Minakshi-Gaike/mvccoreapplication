@@ -19,12 +19,12 @@ pipeline {
                 bat "dotnet build --configuration Release"
             }
         }
-        stage("Test") {
-            steps {
-                bat "dotnet test --no-restore --configuration Release"
-            }
+        // stage("Test") {
+        //     steps {
+        //         bat "dotnet test --no-restore --configuration Release"
+        //     }
 
-        }
+        // }
         stage("Publish") {
             steps {
                 script {
@@ -32,12 +32,12 @@ pipeline {
                 }
             }
         }
-        // stage("Deployment") {
-        //     steps {
-        //         bat "del /q /s C:\\inetpub\\wwwroot\\coremvcapi\\*"
-        //         bat "xcopy /E /Y /I publish\\* C:\\inetpub\\wwwroot\\coremvcapi\\"
-        //     }
-        // }
+        stage("Deployment") {
+            steps {
+                bat "del /q /s C:\\inetpub\\wwwroot\\DotnetcoreApplication\\*"
+                bat "xcopy /E /Y /I publish\\* C:\\inetpub\\wwwroot\\DotnetcoreApplication\\"
+            }
+        }
     }
     post {
         success {

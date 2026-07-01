@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("dotnetcoreapplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c5dff56bea8808c8cdb813330a4ef03c12459df")]
 [assembly: System.Reflection.AssemblyProductAttribute("dotnetcoreapplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("dotnetcoreapplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -96,3 +96,4 @@ D:\Jenkins\dotnetcoreapplication\dotnetcoreapplication\obj\Debug\net10.0\refint\
 D:\Jenkins\dotnetcoreapplication\dotnetcoreapplication\obj\Debug\net10.0\dotnetcoreapplication.pdb
 D:\Jenkins\dotnetcoreapplication\dotnetcoreapplication\obj\Debug\net10.0\dotnetcoreapplication.genruntimeconfig.cache
 D:\Jenkins\dotnetcoreapplication\dotnetcoreapplication\obj\Debug\net10.0\ref\dotnetcoreapplication.dll
+D:\Jenkins\dotnetcoreapplication\dotnetcoreapplication\obj\Debug\net10.0\dotnetcoreapplication.sourcelink.json
